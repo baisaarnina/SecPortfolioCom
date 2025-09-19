@@ -24,7 +24,7 @@ const Footer: FC = () => {
   }, [])
 
   return (
-    <footer className='pt-8' id='footer'>
+    <footer className='pt-8 bg-black' id='footer'>
       <div className='container'>
         <div className='grid grid-cols-1 sm:grid-cols-6 lg:gap-20 md:gap-24 sm:gap-12 gap-12 pb-10'>
           {/* <div className='col-span-2'>
@@ -59,7 +59,7 @@ const Footer: FC = () => {
             <div className='flex gap-20'>
               {footerlink.map((product, i) => (
                 <div key={i} className='group relative col-span-2'>
-                  <p className='text-black text-xl font-semibold mb-9'>
+                  <p className='text-white text-xl font-semibold mb-9'>
                     {product.section}
                   </p>
                   <ul>
@@ -67,7 +67,7 @@ const Footer: FC = () => {
                       <li key={i} className='mb-3'>
                         <Link
                           href={item.href}
-                          className='text-black/60 hover:text-black text-base font-normal mb-6'>
+                          className='text-white/60 hover:text-primary text-base font-normal mb-6'>
                           {item.label}
                         </Link>
                       </li>
@@ -84,18 +84,18 @@ const Footer: FC = () => {
                   icon='solar:point-on-map-perspective-bold'
                   className='text-primary text-3xl lg:text-2xl inline-block me-2'
                 />
-                <p className='text-black text-base'>
-                  Al Zahiya Streer, Abudhabi, UAE
+                <p className='text-white text-base'>
+                  Turkey, Seyhan Adana, 01120
                 </p>
               </div>
-              <Link href='tel:+971 56 201 7351'>
+              <Link href='tel:+90 538 616 3797'>
                 <div className='flex'>
                   <Icon
                     icon='solar:phone-bold'
                     className='text-primary text-3xl lg:text-2xl inline-block me-2'
                   />
-                  <p className='text-black/60 hover:text-black text-base'>
-                    +971 56 201 7351
+                  <p className='text-primary hover:text-black text-base'>
+                    +90 538 616 3797
                   </p>
                 </div>
               </Link>
@@ -105,17 +105,17 @@ const Footer: FC = () => {
                     icon='solar:mailbox-bold'
                     className='text-primary text-3xl lg:text-2xl inline-block me-2'
                   />
-                  <p className='text-black/60 hover:text-black text-base'>
-                    arjimpat092705@gmail.com
+                  <p className='text-white hover:text-black text-base'>
+                    nicasiojeron09@gmail.com
                   </p>
                 </div>
               </Link>
             </div>
           </div>
         </div>
-        <div className='border-t border-grey/15 py-5 flex flex-col sm:flex-row justify-between sm:items-center gap-5'>
-          <p className='text-sm text-black/70'>
-            @2025 - Mary Jane Macalinao. All Rights Reserved 
+        <div className='border-t border-white/15 py-5 flex flex-col sm:flex-row justify-between sm:items-center gap-5'>
+          <p className='text-sm text-white'>
+            @2025 - Geroncio Nicasio. All Rights Reserved 
           </p>
         </div>
       </div>

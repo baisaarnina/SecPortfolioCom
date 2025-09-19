@@ -16,16 +16,9 @@ const HeaderData: HeaderItem[] = [
 
 const FeaturesData: FeaturesType[] = [
   {
-    imgSrc: '/images/Features/1.jpg',
-    heading: 'RIXOS MARINA ABU DHABI',
-    date: 'March 2024 - Present ',
-    loc: 'Marina Mall, Ring Rd - Al Kasir - Al Marina - Abu Dhabi, UAE',
-    links: 'www.rixos.com'
-  },
-  {
     imgSrc: '/images/Features/3.png',
-    heading: 'MAKI GAZIPASA BRANCH',
-    date:'July 2022 - February 2024',
+    heading: 'MAKI ROOF RESTAURANT',
+    date:'July 2022 - Present',
     loc: 'Cemalpaşa, Vali Yolu Caddesi,Ethem Ekin Sk. No:2/A, 01120 Seyhan/Adana, Turkey',
     links:'www.makirestoran.com'
   },
@@ -37,16 +30,23 @@ const FeaturesData: FeaturesType[] = [
     links:'www.sushig.com.tr'
   },
   {
-    imgSrc: '/images/Features/4.jpg',
+    imgSrc: '/images/Features/4.png',
     heading: 'SUSHE & SUSHE RESTAURANT',
     date:'October 2018 - January 2020',
     loc: 'Yenişehir Mh. M. Akyol Sk. MVK Square No. 13/239 Pendik Istanbul Turkey',
     links:'www.sushesushe.com'
   },
   {
+    imgSrc: '/images/Features/1.png',
+    heading: 'CHINA BIG BOX SUSHI',
+    date: 'March 2014 - 2018',
+    loc: 'Mecidiye Mahallesi, Ambarlıdere Yolu Sokak No: 15/C, Ortaköy, Beşiktaş, İstanbul, Turkey',
+    links: 'www.makirestoran.com'
+  },
+  {
     imgSrc: '/images/Features/5.jfif',
     heading: 'CHINA LOTUS SUSHI & RESTAURANT',
-    date:'June 2010 - April 2018',
+    date:'June 2012 - April 2014',
     loc: 'Ataşehir Istanbul Turkey',
     links: 'www.chinalotus.com.tr'
   },

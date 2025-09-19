@@ -98,12 +98,12 @@ const Header: React.FC = () => {
           <div className='flex items-center gap-2 lg:gap-3'>
             <Link
               href='#'
-              className='text-lg font-medium hover:text-primary hidden xl:block'>
+              className='text-lg font-medium text-white hover:text-primary hidden xl:block'>
               <Icon
                 icon='solar:phone-bold'
                 className='text-primary text-3xl lg:text-2xl inline-block me-2'
               />
-              +971 56 201 7351
+              +90 538 616 3797
             </Link>
             {/* <button
               className='hidden lg:block text-primary duration-300 bg-primary/15 hover:text-white hover:bg-primary font-medium text-lg py-2 px-6 rounded-full hover:cursor-pointer'
@@ -201,7 +201,7 @@ const Header: React.FC = () => {
               icon='solar:phone-bold'
               className='text-primary text-3xl lg:text-2xl inline-block me-2'
             />
-            +1(909) 235-9814
+            +90 538 616 3797
           </Link>
           <nav className='flex flex-col items-start p-4'>
             {headerLink.map((item, index) => (

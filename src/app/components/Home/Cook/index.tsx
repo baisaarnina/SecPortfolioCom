@@ -4,16 +4,16 @@ import Image from 'next/image'
 
 const Cook = () => {
   return (
-    <section className='relative' id='about'>
-      <div className='container px-4'>
-        <div className='absolute right-0 bottom-[-18%] xl:block hidden'>
+    <section className='relative bg-black' id='about'>
+      <div className='container px-4' >
+        {/* <div className='absolute right-0 bottom-[-18%] xl:block hidden'>
           <Image
             src='/images/Cook/1.png'
             alt='burger-image'
             width={463}
             height={622}
           />
-        </div>
+        </div> */}
         <div className='grid grid-cols-1 lg:grid-cols-12 my-16 space-x-5'>
           <div className='lg:col-span-6 flex lg:justify-start justify-center'>
             <Image
@@ -27,17 +27,16 @@ const Cook = () => {
             <p className='text-primary text-lg font-normal mb-3 tracking-widest uppercase lg:text-start text-center'>
               About Me
             </p>
-            <h2 className='lg:text-start text-center'>
+            <h2 className='lg:text-start text-center text-white'>
               Crafted with Passion, Served with Pride
             </h2>
-            <p className='text-black/50 text-lg font-normal my-5 text-start'>
-              For over a decade, I’ve dedicated myself to the art of sushi — not just as food, but as an experience. 
-              From the delicate balance of flavors to the beauty of presentation, 
-              I treat every roll, every slice, and every plate as a canvas. 
+            <p className='text-white/60 text-lg font-normal my-5 text-start'>
+              With over a decade of experience as a professional Sushi Chef, I have built a respected reputation for managing sushi cuisines with precision and artistry.
+              My journey has been shaped by a dedication to both taste and presentation—treating every dish as a canvas where tradition meets creativity.
             </p>
-            <p className='text-black/50 text-lg font-normal mb-10 text-start'>
-                 My passion lies in creating dishes that delight the eye as much as they satisfy the palate, blending tradition with a touch of modern creativity. 
-              Crafting sushi isn’t simply my profession — it’s my way of sharing culture, artistry, and joy with every customer I serve.
+            <p className='text-white/60 text-lg font-normal mb-10 text-start'>
+              Beyond preparation, I take pride in the craft of decorating and presenting sushi that delights the senses, always striving to exceed customer expectations.
+              For me, sushi is not just food—it is a performance of skill, passion, and respect for the culture it represents.
             </p>
             {/* <button className='text-xl font-medium rounded-full text-white py-3 px-8 duration-300 bg-primary w-fit border border-primary hover:bg-transparent hover:text-primary hover:cursor-pointer'>
               Learn more
