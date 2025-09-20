@@ -18,7 +18,7 @@ const Hero = () => {
             <div className='flex flex-col sm:flex-row gap-10 items-center justify-center lg:justify-start'>
               <div>
                 <p className='text-xl text-primary'>
-                  <CountUp end={14} duration={5} />+
+                  <CountUp end={16} duration={5} />+
                 </p>
                 <p className='text-white text-lg '>
                   Years of Experience

@@ -90,7 +90,7 @@ const Header: React.FC = () => {
           {/* <div>
             <Logo />
           </div> */}
-          <nav className='hidden lg:flex grow items-center gap-4 xl:gap-6  justify-center'>
+          <nav className='hidden lg:flex grow items-center gap-4 xl:gap-6  justify-center text-white'>
             {headerLink.map((item, index) => (
               <HeaderLink key={index} item={item} />
             ))}

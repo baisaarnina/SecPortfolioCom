@@ -28,7 +28,7 @@ const Cook = () => {
               About Me
             </p>
             <h2 className='lg:text-start text-center text-white'>
-              Crafted with Passion, Served with Pride
+              Forged with Skill, Served with Strength.
             </h2>
             <p className='text-white/60 text-lg font-normal my-5 text-start'>
               With over a decade of experience as a professional Sushi Chef, I have built a respected reputation for managing sushi cuisines with precision and artistry.
